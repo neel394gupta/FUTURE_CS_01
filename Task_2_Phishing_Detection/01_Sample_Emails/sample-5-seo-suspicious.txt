@@ -1,0 +1,39 @@
+Delivered-To: neel.gupta@example.com
+Received: from mail.digitalgrowth.example.com (unknown [198.51.100.23])
+	by mx.example.com (Postfix) with ESMTP id 3RtY654
+	for <neel.gupta@example.com>; Wed, 11 Nov 2026 11:08:12 +0000 (UTC)
+Return-Path: <bounce@mailblast.example.org>
+Authentication-Results: mx.example.com;
+	spf=none (sender IP is 198.51.100.23) smtp.mailfrom=mailblast.example.org;
+	dkim=none; dmarc=none
+Received-SPF: None (mx.example.com: mailblast.example.org does not designate
+ permitted sender hosts)
+From: "Sophie Martin - Digital Growth" <sophie@digitalgrowth.example.com>
+Reply-To: <info@rankboost.example.net>
+To: <neel.gupta@example.com>
+Subject: Boost your website ranking - 1st page on Google guaranteed
+Date: Wed, 11 Nov 2026 11:08:10 +0000
+Message-ID: <20261111110810.6c3b@digitalgrowth.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hello,
+
+I came across your website and noticed it is not appearing on the first page
+of Google for your main keywords. We help businesses like yours reach the top
+rankings within 30 days - guaranteed.
+
+Our packages start at just $99/month and include:
+  - SEO optimization
+  - Backlink building
+  - Content marketing
+  - Monthly reporting
+
+Reply to this email or visit our offer page:
+http://rankboost.example.net/offer?ref=88421
+
+We have limited slots available this month, so please respond soon.
+
+Best regards,
+Sophie Martin
+Digital Growth Agency

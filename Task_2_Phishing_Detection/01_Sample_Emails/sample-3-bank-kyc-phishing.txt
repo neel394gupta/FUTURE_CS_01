@@ -1,0 +1,51 @@
+Delivered-To: neel.gupta@example.com
+Received: from smtp.hdfcbank-kyc.example.com (unknown [192.0.2.201])
+	by mx.example.com (Postfix) with ESMTP id 1KlM789
+	for <neel.gupta@example.com>; Fri, 13 Nov 2026 08:03:44 +0000 (UTC)
+Return-Path: <alerts@hdfcbank-kyc.example.com>
+Authentication-Results: mx.example.com;
+	spf=softfail (sender IP is 192.0.2.201) smtp.mailfrom=hdfcbank-kyc.example.com;
+	dkim=none; dmarc=none
+Received-SPF: SoftFail (mx.example.com: domain of hdfcbank-kyc.example.com
+ transitioned to not permitted sender)
+From: "HDFC Bank Alerts" <alerts@hdfcbank-kyc.example.com>
+Reply-To: <kyc.department@hdfcbank-kyc.example.com>
+To: <neel.gupta@example.com>
+Subject: Immediate Action Required: Complete your KYC to avoid account suspension
+Date: Fri, 13 Nov 2026 08:03:42 +0000
+Message-ID: <20261113080342.c41e@hdfcbank-kyc.example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Valued Customer,</p>
+
+<p>This is to inform you that your HDFC Bank account will be
+<strong>suspended within 24 hours</strong> because your KYC (Know Your Customer)
+verification is incomplete.</p>
+
+<p>To reactivate your account, please update your details using the secure
+link below:</p>
+
+<p><a href="http://hdfcbank-kyc.example.com/update-kyc">
+Update KYC Now</a></p>
+
+<p>You will be asked to provide:</p>
+<ul>
+  <li>Full name and date of birth</li>
+  <li>Aadhaar number</li>
+  <li>PAN card details</li>
+  <li>Debit card number and CVV</li>
+  <li>One-time password (OTP) received on your mobile</li>
+</ul>
+
+<p>Failure to complete verification will result in permanent account closure
+and loss of access to funds.</p>
+
+<p>Regards,<br>HDFC Bank KYC Department</p>
+
+<p style="font-size:11px;color:#888;">This is an automated message. Please do
+not reply.</p>
+</body>
+</html>

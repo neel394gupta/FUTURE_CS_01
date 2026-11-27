@@ -1,0 +1,45 @@
+Delivered-To: neel.gupta@example.com
+Received: from out-25.smtp.github.com (out-25.smtp.github.com [192.30.252.201])
+	by mx.example.com (Postfix) with ESMTPS id 2WnB987
+	for <neel.gupta@example.com>; Fri, 14 Nov 2026 10:12:36 +0000 (UTC)
+Return-Path: <noreply@github.com>
+Authentication-Results: mx.example.com;
+	spf=pass smtp.mailfrom=github.com;
+	dkim=pass header.d=github.com;
+	dmarc=pass action=none header.from=github.com
+Received-SPF: Pass (mx.example.com: domain of github.com designates
+ 192.30.252.201 as permitted sender)
+From: GitHub <noreply@github.com>
+Reply-To: <noreply@github.com>
+To: <neel.gupta@example.com>
+Subject: [GitHub] A new sign-in to your account
+Date: Fri, 14 Nov 2026 10:12:33 +0000
+Message-ID: <20261114101233.abc123@github.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="UTF-8"
+
+Hi Neel,
+
+A new sign-in to your GitHub account was detected.
+
+  Device: Windows 11 - Chrome
+  Location: New Delhi, India
+  Time: 14 Nov 2026, 10:12 UTC
+
+If this was you, no action is needed. If you don't recognize this activity,
+review your active sessions at:
+https://github.com/settings/sessions
+
+To learn more about account security, visit:
+https://docs.github.com/en/authentication
+
+Thanks,
+The GitHub Team
+
+---
+NOTE FOR TRAINING USE:
+This is an illustrative legitimate (SAFE) control sample constructed for the
+Future Interns Task 2 phishing-awareness exercise. It demonstrates what a
+properly authenticated notification looks like: official domain, matching
+Return-Path, SPF/DKIM/DMARC pass, and links only to the official website.
+It is not a real message from GitHub.

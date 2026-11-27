@@ -1,0 +1,42 @@
+Delivered-To: neel.gupta@example.com
+Received: from mail.indiapost-delivery.example.com (unknown [203.0.113.88])
+	by mx.example.com (Postfix) with ESMTP id 7QwE321
+	for <neel.gupta@example.com>; Thu, 12 Nov 2026 16:27:55 +0000 (UTC)
+Return-Path: <tracking@indiapost-delivery.example.com>
+Authentication-Results: mx.example.com;
+	spf=fail (sender IP is 203.0.113.88) smtp.mailfrom=indiapost-delivery.example.com;
+	dkim=none; dmarc=fail action=none header.from=indiapost-delivery.example.com
+Received-SPF: Fail (mx.example.com: domain of indiapost-delivery.example.com
+ does not designate 203.0.113.88 as permitted sender)
+From: "India Post" <tracking@indiapost-delivery.example.com>
+Reply-To: <support@indiapost-delivery.example.com>
+To: <neel.gupta@example.com>
+Subject: Parcel on hold - Rs. 25 customs fee required for delivery
+Date: Thu, 12 Nov 2026 16:27:53 +0000
+Message-ID: <20261112162753.5e9a@indiapost-delivery.example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+
+<p>Your parcel (tracking ID: <strong>IN20261112483921</strong>) is currently
+on hold at our distribution centre.</p>
+
+<p>A customs clearance fee of <strong>Rs. 25</strong> is required before
+delivery can proceed. This is the final attempt - if payment is not received
+within <strong>48 hours</strong>, the parcel will be returned to the sender.</p>
+
+<p><a href="http://indiapost-delivery.example.com/pay-fee?id=IN20261112483921">
+Pay Rs. 25 now</a></p>
+
+<p>Payment can be made by debit or credit card. You will need to enter your
+card number, expiry date and CVV.</p>
+
+<p>India Post Customer Service</p>
+
+<p style="font-size:11px;color:#888;">Do not reply to this message. This inbox
+is not monitored.</p>
+</body>
+</html>

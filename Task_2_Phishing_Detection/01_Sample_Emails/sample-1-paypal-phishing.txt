@@ -1,0 +1,44 @@
+Delivered-To: neel.gupta@example.com
+Received: from mail.paypal-secure.example.com (mail.paypal-secure.example.com [203.0.113.45])
+	by mx.example.com (Postfix) with ESMTP id 4XyZ123
+	for <neel.gupta@example.com>; Fri, 13 Nov 2026 03:42:19 +0000 (UTC)
+Return-Path: <bounce@paypal-secure.example.com>
+Authentication-Results: mx.example.com;
+	spf=fail (sender IP is 203.0.113.45) smtp.mailfrom=paypal-secure.example.com;
+	dkim=none; dmarc=fail action=none header.from=paypal-secure.example.com
+Received-SPF: Fail (mx.example.com: domain of paypal-secure.example.com does not
+ designate 203.0.113.45 as permitted sender)
+From: "PayPal Service" <service@paypal-secure.example.com>
+Reply-To: <helpdesk@paypal-support.example.net>
+To: <neel.gupta@example.com>
+Subject: Urgent: Your PayPal account has been limited
+Date: Fri, 13 Nov 2026 03:42:17 +0000
+Message-ID: <20261113034217.7f3a@paypal-secure.example.com>
+X-Mailer: PHPMailer 6.1.7
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Customer,</p>
+
+<p>We noticed unusual activity on your PayPal account. Your account has been
+<strong>temporarily limited</strong> for your protection.</p>
+
+<p>To restore full access, you must confirm your identity within
+<strong>24 hours</strong>. After this period, your account will be permanently
+locked and any pending payments will be cancelled.</p>
+
+<p><a href="http://paypal-secure.example.com/verify-login">
+Click here to verify your account now</a></p>
+
+<p>If you do not verify, you may lose access to your balance.</p>
+
+<p>Thank you for your prompt attention.</p>
+
+<p>PayPal Security Team</p>
+
+<p style="font-size:11px;color:#888;">This message was sent to
+neel.gupta@example.com. Please do not reply to this email.</p>
+</body>
+</html>

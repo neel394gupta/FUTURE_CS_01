@@ -1,0 +1,39 @@
+Delivered-To: neel.gupta@example.com
+Received: from mail.microsoft-account-verify.example.net (unknown [198.51.100.77])
+	by mx.example.com (Postfix) with ESMTP id 9AbC456
+	for <neel.gupta@example.com>; Thu, 12 Nov 2026 21:15:02 +0000 (UTC)
+Return-Path: <bounce@microsoft-account-verify.example.net>
+Authentication-Results: mx.example.com;
+	spf=none (sender IP is 198.51.100.77) smtp.mailfrom=microsoft-account-verify.example.net;
+	dkim=none; dmarc=none
+Received-SPF: None (mx.example.com: microsoft-account-verify.example.net does
+ not designate permitted sender hosts)
+From: Microsoft account team <no-reply@microsoft-account-verify.example.net>
+Reply-To: <account-helpdesk3021@example-mail.com>
+To: <neel.gupta@example.com>
+Subject: Your password expires today
+Date: Thu, 12 Nov 2026 21:15:01 +0000
+Message-ID: <20261112211501.8d2f@microsoft-account-verify.example.net>
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear User,</p>
+
+<p>Our records show that the password for your Microsoft account
+(<strong>neel.gupta@example.com</strong>) is scheduled to expire today.</p>
+
+<p>To keep your current password, please confirm it by signing in below.
+If you do not confirm within <strong>12 hours</strong>, you will be signed out
+of all devices and will need to contact support to recover access.</p>
+
+<p><a href="https://microsoft-account-verify.example.net/login?session=88213">
+Keep my current password</a></p>
+
+<p>Microsoft Account Team</p>
+
+<p style="font-size:11px;color:#888;">Microsoft Corporation, One Microsoft Way,
+Redmond, WA 98052</p>
+</body>
+</html>
