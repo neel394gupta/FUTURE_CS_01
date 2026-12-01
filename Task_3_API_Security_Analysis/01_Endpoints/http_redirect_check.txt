@@ -1,0 +1,4 @@
+﻿=== HTTP to HTTPS REDIRECT CHECK ===
+Request: http://jsonplaceholder.typicode.com/posts/1
+Status: 200
+Location: 

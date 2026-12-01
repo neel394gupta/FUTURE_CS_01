@@ -1,0 +1,3 @@
+﻿=== GET /posts/999999 (nonexistent) ===
+Status: 404
+StatusText: Not Found

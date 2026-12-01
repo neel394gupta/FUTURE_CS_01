@@ -1,0 +1,6 @@
+﻿=== CORS TEST: GET https://reqres.in/api/users/1 with Origin: https://evil.example ===
+Status: 200
+
+Relevant headers:
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset

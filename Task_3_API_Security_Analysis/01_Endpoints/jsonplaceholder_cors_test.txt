@@ -1,0 +1,9 @@
+﻿=== CORS TEST: GET with Origin: https://evil.example ===
+Status: 200
+
+Relevant headers:
+Access-Control-Allow-Origin: https://evil.example
+Access-Control-Allow-Credentials: true
+Vary: Origin, Accept-Encoding
+
+Interpretation: If ACAO echoes 'https://evil.example' while credentials are allowed, any website can make credentialed cross-origin reads (CORS misconfiguration).

@@ -1,0 +1,51 @@
+﻿=== GET https://reqres.in/api/users/1 ===
+Status: 200
+
+--- Response Headers ---
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+cdn-cache-control: max-age=60
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: cross-origin
+Link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Origin-Agent-Cluster: ?1
+Ratelimit-Limit: 20
+Ratelimit-Policy: 20;w=60
+Ratelimit-Remaining: 19
+Ratelimit-Reset: 60
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=lyPVvQTDFTNv0eq3eibOD5JIRnoQGhfSC6z5XwHMieI%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1794677260"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=lyPVvQTDFTNv0eq3eibOD5JIRnoQGhfSC6z5XwHMieI%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1794677260"
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Dns-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: DENY
+X-Permitted-Cross-Domain-Policies: none
+X-Ratelimit-Limit: 40
+X-Ratelimit-Remaining: 32
+X-Ratelimit-Reset: 1794700800
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Tip: Need more than /api/users? Build custom collections - app.reqres.in/dashboard
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: 208dad70-e106-64f3-2970-ec36f73553ef
+X-Robots-Tag: noindex, nofollow
+X-Xss-Protection: 0
+cf-cache-status: REVALIDATED
+CF-RAY: a5a7fea5b80fd28d-FRA
+Accept-Ranges: bytes
+Content-Length: 894
+Cache-Control: public, max-age=14400, s-maxage=60
+Content-Type: application/json; charset=utf-8
+Date: Sat, 14 Nov 2026 18:14:14 GMT
+ETag: W/"37e-gUCZhZY881pgIo2thUa/eVkwlCc"
+Server: cloudflare
+Via: 1.1 heroku-router
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+
+--- Body ---
+{"data":{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},"support":{"url":"https://reqres.in/go/clerk","text":"Your AI coding agent can add authentication and user management to your app with Clerk. Point it to clerk.com/SKILL.md and get building.","sponsored_by":"Clerk"},"_meta":{"powered_by":"ReqRes","docs_url":"https://reqres.in/docs","upgrade_url":"https://app.reqres.in/upgrade","example_url":"https://reqres.in/docs#example-app","variant":"key_v1","message":"You are on the shared demo (no personal key), which has a low daily limit. A free account gives you your own key with 250 requests a day, plus request logs and your own collections.","cta":{"label":"Get a free key","url":"https://app.reqres.in/?utm_source=reqres_api&utm_medium=json&utm_campaign=demo_meta_key"},"context":"keyless_success"}}

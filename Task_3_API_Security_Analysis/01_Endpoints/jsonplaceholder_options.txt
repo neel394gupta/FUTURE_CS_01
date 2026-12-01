@@ -1,0 +1,20 @@
+﻿=== OPTIONS https://jsonplaceholder.typicode.com/posts/1 ===
+Status: 204
+
+--- Response Headers ---
+Connection: keep-alive
+access-control-allow-credentials: true
+access-control-allow-methods: GET,HEAD,PUT,PATCH,POST,DELETE
+vary: Origin, Access-Control-Request-Headers
+x-ratelimit-limit: 3600000
+x-ratelimit-remaining: 3599999
+x-ratelimit-reset: 1794682820
+cf-cache-status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC",cfEdge;dur=3,cfOrigin;dur=232
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=%2FJG1iVEtt9rYxGtzNTbomJZEzxxeIKcJpmkXwO2MV5iwC0EW0VZ8DYt6Os76C3bJdchoKJtJcYkG5z2af4ExlW4vMIXEiGCiSCE8HlDD0ar6ThK3ZtXYcBcQKo1ZYEV4d7chzd5HnkfPH7%2Bne8leHEW%2BYo%2FIT5yLCEPA"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+CF-RAY: a5a7fd6bea0a6047-SIN
+alt-svc: h3=":443"; ma=86400
+Date: Sat, 14 Nov 2026 18:13:24 GMT
+Server: cloudflare
+X-Powered-By: Express

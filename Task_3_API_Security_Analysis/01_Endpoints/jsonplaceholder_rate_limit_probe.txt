@@ -1,0 +1,17 @@
+﻿=== RATE LIMIT PROBE: 10 sequential GET requests ===
+Target: https://jsonplaceholder.typicode.com/posts/{1..10}
+Duration: 3.7s
+
+Results:
+Req 1 -> 200 (3600000)
+Req 2 -> 200 (3600000)
+Req 3 -> 200 (3600000)
+Req 4 -> 200 (3600000)
+Req 5 -> 200 (3600000)
+Req 6 -> 200 (3600000)
+Req 7 -> 200 (3600000)
+Req 8 -> 200 (3600000)
+Req 9 -> 200 (3600000)
+Req 10 -> 200 (3600000)
+
+Observation: If no 429 responses or RateLimit headers appear, the API does not advertise a rate limit.

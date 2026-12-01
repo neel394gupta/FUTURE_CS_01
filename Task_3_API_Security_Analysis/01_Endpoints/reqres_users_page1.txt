@@ -1,0 +1,51 @@
+﻿=== GET https://reqres.in/api/users?page=1 ===
+Status: 200
+
+--- Response Headers ---
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Access-Control-Expose-Headers: Retry-After,X-Request-ID,Link,X-Total-Count,RateLimit-Limit,RateLimit-Remaining,RateLimit-Reset,RateLimit-Policy,X-RateLimit-Limit,X-RateLimit-Remaining,X-RateLimit-Reset
+Cdn-Cache-Control: no-store
+Cross-Origin-Opener-Policy: same-origin
+Cross-Origin-Resource-Policy: cross-origin
+Link: <https://reqres.in/openapi.json>; rel="service-desc", <https://reqres.in/docs>; rel="service-doc",<https://reqres.in/api/users?page=1>; rel="first", <https://reqres.in/api/users?page=2>; rel="next", <https://reqres.in/api/users?page=2>; rel="last"
+Nel: {"report_to":"heroku-nel","response_headers":["Via"],"max_age":3600,"success_fraction":0.01,"failure_fraction":0.1}
+Origin-Agent-Cluster: ?1
+Ratelimit-Limit: 20
+Ratelimit-Policy: 20;w=60
+Ratelimit-Remaining: 19
+Ratelimit-Reset: 60
+Referrer-Policy: strict-origin-when-cross-origin
+Report-To: {"group":"heroku-nel","endpoints":[{"url":"https://nel.heroku.com/reports?s=tP0mQgu%2FxY%2FrN5qcfkMWhvKwrl7Yjd6tt2t5lpMPYRo%3D\u0026sid=c4c9725f-1ab0-44d8-820f-430df2718e11\u0026ts=1794680055"}],"max_age":3600}
+Reporting-Endpoints: heroku-nel="https://nel.heroku.com/reports?s=tP0mQgu%2FxY%2FrN5qcfkMWhvKwrl7Yjd6tt2t5lpMPYRo%3D&sid=c4c9725f-1ab0-44d8-820f-430df2718e11&ts=1794680055"
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+X-Content-Type-Options: nosniff
+X-Dns-Prefetch-Control: off
+X-Download-Options: noopen
+X-Frame-Options: DENY
+X-Permitted-Cross-Domain-Policies: none
+X-Ratelimit-Limit: 250
+X-Ratelimit-Remaining: 248
+X-Ratelimit-Reset: 1794700800
+X-Reqres-Docs: https://reqres.in
+X-Reqres-Message: This API is powered by ReqRes. Deploy your own backend in 30 seconds!
+X-Reqres-Templates: https://app.reqres.in/templates
+X-Reqres-Tip: Build with your own data, not fixtures - app.reqres.in/dashboard
+X-Reqres-Upgrade: https://app.reqres.in/upgrade
+X-Request-Id: 7c90d627-0f68-08ba-deb8-42106c36f5f1
+X-Robots-Tag: noindex, nofollow
+X-Total-Count: 12
+X-Xss-Protection: 0
+cf-cache-status: BYPASS
+CF-RAY: a5a7fea7bd6bd28d-FRA
+Content-Length: 1610
+Cache-Control: public, max-age=30
+Content-Type: application/json; charset=utf-8
+Date: Sat, 14 Nov 2026 18:14:15 GMT
+ETag: W/"64a-u8E0TKsw8yebkF34MWHvT19LNBM"
+Server: cloudflare
+Via: 1.1 heroku-router
+X-Powered-By: ReqRes.in - Deploy backends in 30 seconds
+
+--- Body (truncated) ---
+{"page":1,"per_page":6,"total":12,"total_pages":2,"data":[{"id":1,"email":"george.bluth@reqres.in","first_name":"George","last_name":"Bluth","avatar":"https://reqres.in/img/faces/1-image.jpg"},{"id":2,"email":"janet.weaver@reqres.in","first_name":"Janet","last_name":"Weaver","avatar":"https://reqres.in/img/faces/2-image.jpg"},{"id":3,"email":"emma.wong@reqres.in","first_name":"Emma","last_name":"Wong","avatar":"https://reqres.in/img/faces/3-image.jpg"},{"id":4,"email":"eve.holt@reqres.in","first_name":"Eve","last_name":"Holt","avatar":"https://reqres.in/img/faces/4-image.jpg"},{"id":5,"email":"charles.morris@reqres.in","first_name":"Charles","last_name":"Morris","avatar":"https://reqres.in/img/faces/5-image.jpg"},{"id":6,"email":"tracey.ramos@reqres.in","first_name":"Tracey","last_name":"R
